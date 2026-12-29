@@ -5,7 +5,7 @@ export const PROFILE = {
   name: "Koray Demir",
   handle: "korayda4",
   headline: "Full Stack Developer",
-  focus: "MERN Stack",
+  focus: "MERN Stack & .NET",
   location: "Istanbul, Türkiye",
   timezone: "UTC+3",
   avatar: "/img/1754502027924.png",
@@ -16,15 +16,15 @@ export const PROFILE = {
   },
   intro: "Building end-to-end web & mobile products.",
   summary:
-    "Full Stack Developer with 2 years of professional experience (4 years hands-on) designing, building and deploying web and mobile applications. Front ends in React, Next.js and React Native; back ends in Node.js (Express, NestJS) and ASP.NET on Firebase and Supabase. Ships to production with CI/CD, Linux VPS and Vercel.",
+    "Full Stack Developer with 3+ years of professional experience (4+ years hands-on) designing, building and deploying web and mobile applications. Front ends in React, Next.js and React Native; back ends in Node.js (Express, NestJS) and ASP.NET on Firebase and Supabase. Ships to production with CI/CD, Linux VPS and Vercel.",
 };
 
 export const STATS = [
-  { value: "2", unit: "yrs", label: "Professional experience", note: "+ nearly 2 yrs of independent & own-company builds" },
-  { value: "11.6", unit: "K", label: "Total web views", note: "Across live web projects" },
+  { value: "3+", unit: "yrs", label: "Professional experience", note: "+ independent & own-company builds" },
+  { value: "490", unit: "K", label: "Total web impressions", note: "6K clicks · Across live web projects" },
   { value: "3", unit: "", label: "Active real-world projects", note: "Currently in development" },
-  { value: "MERN", unit: "", label: "Core stack", note: "MongoDB · Express · React · Node.js" },
-  { value: "750", unit: "+", label: "Afet Noktası users", note: "4.6/5 on Google Play" },
+  { value: "MERN", unit: " + .NET", label: "Core stack", note: "MongoDB · Express · React · Node.js · .NET" },
+  { value: "10", unit: "K", label: "Afet Noktası users", note: "4.6/5 on Google Play" },
   { value: "99", unit: "", label: "Lighthouse score", note: "Across 8+ e-commerce sites" },
 ]
 
@@ -39,7 +39,7 @@ export const FEATURED = [
     description:
       "React Native app for Android & iOS, a Next.js web platform and an ASP.NET REST API on a Linux VPS behind Cloudflare, shipped via GitHub Actions. Real-time quake and wildfire alerts with Firebase push, live sync and offline peer-to-peer messaging.",
     metrics: [
-      { value: "750+", label: "Users" },
+      { value: "10K", label: "Users" },
       { value: "4.6/5", label: "Google Play" },
       { value: "3", label: "Platforms" },
     ],
@@ -181,6 +181,7 @@ export const STACK_PRIMARY = [
 ];
 
 export const STACK_CORE_PLUS = [
+  { id: "dotnet", name: ".NET", role: "Backend", note: "ASP.NET & REST APIs" },
   { id: "next", name: "Next.js", role: "Framework", note: "SSR & App Router" },
   { id: "rn", name: "React Native", role: "Mobile", note: "iOS & Android apps" },
   { id: "ts", name: "TypeScript", role: "Language", note: "Typed, safer code" },

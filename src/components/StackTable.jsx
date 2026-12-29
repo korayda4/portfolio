@@ -1,7 +1,7 @@
 import React, { useId, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { CaretDown } from "phosphor-react";
-import { SiExpress, SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTypescript } from "react-icons/si";
+import { SiDotnet, SiExpress, SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTypescript } from "react-icons/si";
 import { TbBrandReactNative } from "react-icons/tb";
 import { STACK_CORE_PLUS, STACK_PRIMARY, STACK_SECONDARY } from "../data/profile";
 import { Section, SectionHead } from "./ui";
@@ -11,6 +11,7 @@ const PRIMARY_ICONS = {
   express: SiExpress,
   react: SiReact,
   node: SiNodedotjs,
+  dotnet: SiDotnet,
   next: SiNextdotjs,
   rn: TbBrandReactNative,
   ts: SiTypescript,
@@ -27,7 +28,7 @@ export default function StackTable() {
       <SectionHead
         id="stack"
         title="Core stack"
-        aside={<span className="count">MERN</span>}
+        aside={<span className="count">MERN + .NET</span>}
       />
 
       <ul className="core-stack">
