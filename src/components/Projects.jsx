@@ -58,7 +58,9 @@ export default function Projects() {
                   <a href={project.link} target="_blank" rel="noopener noreferrer" className="repo-name">
                     {project.name}
                   </a>
-                  <span className={`badge badge-${project.category}`}>{project.badge}</span>
+                  <span className={`badge badge-${project.badge === "Live" ? "live" : project.category}`}>
+                    {project.badge}
+                  </span>
                 </div>
                 <p className="repo-desc">{project.description}</p>
                 <div className="repo-meta">

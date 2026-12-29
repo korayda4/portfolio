@@ -386,6 +386,12 @@
   margin-top: 12px;
 }
 
+.feature-wide {
+  grid-column: 1 / -1;
+  padding: 24px;
+  gap: 20px;
+}
+
 /* ---------- Mark (logo tile) ---------- */
 
 .mark {
@@ -1440,11 +1446,13 @@
     font-size: 28px;
   }
 
-  .feature-lead {
+  .feature-lead,
+  .feature-wide {
     padding: 20px;
   }
 
-  .feature-lead .feature-top {
+  .feature-lead .feature-top,
+  .feature-wide .feature-top {
     flex-wrap: wrap;
   }
 

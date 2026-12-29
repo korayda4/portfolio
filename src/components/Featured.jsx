@@ -60,15 +60,31 @@ export default function Featured() {
 
       <div className="feature-pair">
         {rest.map((item) => (
-          <article key={item.id} className="card feature-small">
+          <article key={item.id} className={`card feature-small ${item.wide ? "feature-wide" : ""}`}>
             <div className="feature-top">
-              <ProductLogo item={item} size={40} />
+              <ProductLogo item={item} size={item.wide ? 48 : 40} />
               <div className="feature-title">
                 <h3>{item.name}</h3>
                 <p>{item.tagline}</p>
               </div>
+              {item.link && (
+                <a className="btn" href={item.link} target="_blank" rel="noopener noreferrer">
+                  {item.linkLabel || "Open"}
+                  <ArrowUpRight size={13} />
+                </a>
+              )}
             </div>
             <p className="feature-desc">{item.description}</p>
+            {item.metrics && (
+              <dl className="feature-metrics">
+                {item.metrics.map((metric) => (
+                  <div key={metric.label}>
+                    <dt>{metric.label}</dt>
+                    <dd>{metric.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
             <Chips items={item.stack} />
           </article>
         ))}

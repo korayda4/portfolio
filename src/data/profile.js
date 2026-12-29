@@ -22,7 +22,7 @@ export const PROFILE = {
 export const STATS = [
   { value: "3+", unit: "yrs", label: "Professional experience", note: "+ independent & own-company builds" },
   { value: "490", unit: "K", label: "Total web impressions", note: "6K clicks · Across live web projects" },
-  { value: "3", unit: "", label: "Active real-world projects", note: "Currently in development" },
+  { value: "4", unit: "", label: "Active real-world projects", note: "Live & in development" },
   { value: "MERN", unit: " + .NET", label: "Core stack", note: "MongoDB · Express · React · Node.js · .NET" },
   { value: "10", unit: "K", label: "Afet Noktası users", note: "4.6/5 on Google Play" },
   { value: "99", unit: "", label: "Lighthouse score", note: "Across 8+ e-commerce sites" },
@@ -46,6 +46,23 @@ export const FEATURED = [
     stack: ["React Native", "Next.js", "ASP.NET", "Firebase", "TanStack Query", "Kotlin"],
   },
   {
+    id: "watchparty",
+    name: "WatchParty",
+    tagline: "Free social watch & play space",
+    logo: "/img/watchparty.svg",
+    link: "https://watchparty-sable-six.vercel.app/",
+    linkLabel: "Open app",
+    wide: true,
+    description:
+      "Free web space to watch movies, series, and videos in sync with friends and play games together — with instant rooms, voice & text chat, and zero paywalls.",
+    metrics: [
+      { value: "Free", label: "Access" },
+      { value: "Sync", label: "Movies & Video" },
+      { value: "Play", label: "Games & Chat" },
+    ],
+    stack: ["Next.js", "React", "Real-Time Sync", "Voice & Chat", "Vercel"],
+  },
+  {
     id: "ucuzz",
     name: "Ucuzz",
     logo: "/img/ucuzz.png",
@@ -66,6 +83,15 @@ export const FEATURED = [
 
 // category: web | mobile | oss | client
 export const PROJECTS = [
+  {
+    name: "WatchParty",
+    description:
+      "Free web space to watch movies, series, and videos in sync with friends, play games together, and talk via voice & text chat.",
+    stack: ["Next.js", "React", "Real-Time Sync", "Vercel"],
+    category: "web",
+    badge: "Live",
+    link: "https://watchparty-sable-six.vercel.app/",
+  },
   {
     name: "vibe-security",
     description: "Open-source npm package, published and maintained as @korayda4/vibe-security (v1.4.0).",
@@ -327,6 +353,7 @@ export const MEMORIES = [
 
 export const MARKS = [
   { name: "Afet Noktası", caption: "Flagship · Full stack", image: "/img/afet-noktasi.png", link: "https://www.afettr.com/" },
+  { name: "WatchParty", caption: "Free watch & play · Web app", image: "/img/watchparty.svg", link: "https://watchparty-sable-six.vercel.app/" },
   { name: "RexAI", caption: "Orchestrator AI · Independent", image: "/img/rexai.png" },
 ];
 
